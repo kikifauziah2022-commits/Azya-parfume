@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Rizki Ika Suci Fauziah</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="container-fluid py-3 fixed-top bg-dark-theme">
+        <div class="container d-flex justify-content-between align-items-center">
+            <a href="#" class="logo text-decoration-none">RIZKI</a>
+            <nav class="d-flex gap-4">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero-section container d-flex align-items-center justify-content-center">
+        <div class="row align-items-center w-100">
+            
+            <div class="col-md-5 text-center text-md-end mb-5 mb-md-0">
+                <div class="profile-image-container">
+                    <img src="profile.png" alt="Rizki Profile" class="profile-image">
+                </div>
+            </div>
+
+            <div class="col-md-7 ps-md-5 text-center text-md-start">
+                <p class="greeting mb-1">Hi, It's <span class="highlight-text">Rizki</span></p>
+                <h1 class="job-title mb-4">I'm a <span class="accent-text">Python Developer</span></h1>
+                
+                <p class="description mb-4">
+                    Mahasiswa Universitas Negeri Surabaya (UNESA) yang berfokus pada pengembangan aplikasi Python, Computer Vision, dan Media Production. Senang membangun solusi digital yang kreatif dan efisien.
+                </p>
+
+                <div class="social-icons d-flex gap-3 justify-content-center justify-content-md-start mb-4">
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+
+                <a href="#contact" class="btn btn-hire">Hire me</a>
+            </div>
+
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
